@@ -2,6 +2,8 @@
 
 This is the profile I used on Windows with **VODKA 0.9.2 and TrueKeys 0.6.2**. In the pause menu, hover over a row to highlight it, then left-click to open it. Right-click goes back. In gameplay, the same buttons fire and aim.
 
+**Tested and working on Tequila 0.7.1** (26 December 2026): verified in a separate Tequila playground copy with its own data/cache — movement, mouse look, pause-menu hover + left-click select, right-click back, and map click/drag/zoom all worked. The playground's stock bindings and loader were backed up for rollback.
+
 [Download the profile (ZIP)](https://github.com/bullee04-glitch/vodka-truekeys-profile/archive/refs/heads/main.zip)
 
 ## Restore the profile
@@ -34,7 +36,7 @@ The `[mouse]` section sets `camera = native`, sensitivity `1.0`, aim multiplier 
 
 Open the pause menu, hover over **Settings**, left-click it, then right-click to return. On the map, check that a short click places a waypoint and a drag pans. If hover works but clicks do nothing, check the TrueKeys status file and the VODKA launch log for `truekeys.ini read (0 problem lines)`.
 
-This snapshot comes from a working VODKA session on 26 December 2026. Tequila compatibility is unverified. To roll back, close the game and restore the files you backed up.
+This snapshot comes from a working VODKA session on 26 December 2026 and was then verified working on Tequila 0.7.1 the same day. To roll back, close the game and restore the files you backed up.
 
 ## Credits
 

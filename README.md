@@ -17,6 +17,10 @@ This is the profile I used on Windows with **VODKA 0.9.2 and TrueKeys 0.6.2**. I
 
 **Controller users:** `host_pad = ignore` drops controller input. To allow switching devices, change it to `auto`. That changes the captured behavior.
 
+## Use with Tequila
+
+Tested and working on **Tequila 0.7.1**. Full player install steps and a developer implementation spec — the exact menu click-on-item, hover, cursor and map settings, plus acceptance tests — are in [TEQUILA-INTEGRATION.md](TEQUILA-INTEGRATION.md), written so the behavior can be merged into the next Tequila version natively.
+
 ## Controls at a glance
 
 | Context | Input | Action |

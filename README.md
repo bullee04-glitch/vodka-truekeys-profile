@@ -47,8 +47,10 @@ keyboard/mouse mapper stays off and does not fight TrueKeys.
 - **Tequila 0.7.1** — same day, in a separate playground copy with its own
   data/cache (stock bindings and loader backed up for rollback). Movement, mouse
   look, pause-menu hover + left-click select, right-click back, and map
-  click/drag/zoom all worked. See [TEQUILA-INTEGRATION.md](TEQUILA-INTEGRATION.md)
-  for install steps and the implementation spec for Tequila's developer.
+  click/drag/zoom all worked (Classic renderer). See [TEQUILA-INTEGRATION.md](TEQUILA-INTEGRATION.md)
+  for install steps and the implementation spec for Tequila's developer, and
+  [NATIVE-COMPAT.md](NATIVE-COMPAT.md) for what the native renderer still needs
+  before Classic mods (JF, VISE, TrueKeys) can run there.
 
 ## What's in this repo
 
